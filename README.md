@@ -15,8 +15,11 @@ Batch replay and failure recovery
 
 **2. Technologies Used**
 Python 3.11
+
 Pandas
+
 CSV files
+
 VS Code
 
 
