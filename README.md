@@ -25,22 +25,24 @@ VS Code
 
 
 **3. Architecture****
-Transaction CSV + Account CSV |
 
-v Deduplication | 
+Transaction CSV + Account CSV 
 
-v Account Validation | 
+ Deduplication 
 
-v Curated Transactions |
+ Account Validation 
 
-v Anomaly Detection | 
+Curated Transactions
 
-v Daily Balance Calculation
+Anomaly Detection 
+
+Daily Balance Calculation
 
 Replay provides a separate demonstration of restart-safe batch processing.
 
 
 **4. Project Files**
+
 deduplication.py
 
 validation.py
@@ -55,6 +57,7 @@ replay.py
 
 
 **5. Output Files**
+
 deduplicated_transactions.csv
 
 validated_transactions.csv
@@ -71,6 +74,7 @@ replayed_transactions.csv
 
 
 **6. Execution Commands**
+
 Run the following commands in order:
 
 py -3.11 deduplication.py
@@ -87,6 +91,7 @@ py -3.11 replay.py
 
 
 **7. Failure Recovery Demonstration**
+
 Simulate a failure:
 
 py -3.11 replay.py --fail
@@ -101,6 +106,7 @@ This demonstrates basic restart-safe file output.
 
 
 **8. Performance Notes**
+
 Technology: Python 3.11 and Pandas
 
 Processing Type: Batch Processing
