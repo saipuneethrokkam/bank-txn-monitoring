@@ -14,6 +14,7 @@ Batch replay and failure recovery
 
 
 **2. Technologies Used**
+
 Python 3.11
 
 Pandas
@@ -25,11 +26,17 @@ VS Code
 
 **3. Architecture****
 Transaction CSV + Account CSV |
+
 v Deduplication | 
+
 v Account Validation | 
+
 v Curated Transactions |
+
 v Anomaly Detection | 
+
 v Daily Balance Calculation
+
 Replay provides a separate demonstration of restart-safe batch processing.
 
 
