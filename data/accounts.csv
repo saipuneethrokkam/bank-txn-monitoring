@@ -1,0 +1,4 @@
+account_id,account_status,opening_balance
+A001,ACTIVE,100000
+A002,ACTIVE,50000
+A003,INACTIVE,20000

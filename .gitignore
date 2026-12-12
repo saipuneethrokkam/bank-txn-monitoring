@@ -1,0 +1,7 @@
+.venv/
+.venv311/
+.venv_old/
+__pycache__/
+*.pyc
+output/
+*.tmp
