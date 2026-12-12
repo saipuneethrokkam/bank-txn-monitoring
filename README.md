@@ -24,26 +24,42 @@ VS Code
 
 
 **3. Architecture****
-Transaction CSV + Account CSV | v Deduplication | v Account Validation | v Curated Transactions | v Anomaly Detection | v Daily Balance Calculation
+Transaction CSV + Account CSV |
+v Deduplication | 
+v Account Validation | 
+v Curated Transactions |
+v Anomaly Detection | 
+v Daily Balance Calculation
 Replay provides a separate demonstration of restart-safe batch processing.
 
 
 **4. Project Files**
 deduplication.py
+
 validation.py
+
 anomaly_detection.py
+
 balance_calculation.py
+
 curated.py
+
 replay.py
 
 
 **5. Output Files**
 deduplicated_transactions.csv
+
 validated_transactions.csv
+
 invalid_accounts.csv
+
 curated_transactions.csv
+
 anomaly_report.csv
+
 daily_balances.csv
+
 replayed_transactions.csv
 
 
@@ -51,10 +67,15 @@ replayed_transactions.csv
 Run the following commands in order:
 
 py -3.11 deduplication.py
+
 py -3.11 validation.py
+
 py -3.11 curated.py
+
 py -3.11 anomaly_detection.py
+
 py -3.11 balance_calculation.py
+
 py -3.11 replay.py
 
 
