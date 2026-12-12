@@ -1,11 +1,10 @@
-Banking Transaction Monitoring
+**Banking Transaction Monitoring**
 
 
-1. Project Overview
+**1. Project Overview**
 This project processes banking transactions using Python and Pandas.
 
 It performs:
-
 Duplicate transaction removal
 Account validation
 Suspicious transaction detection
@@ -14,19 +13,19 @@ Curated transaction generation
 Batch replay and failure recovery
 
 
-2. Technologies Used
+**2. Technologies Used**
 Python 3.11
 Pandas
 CSV files
 VS Code
 
 
-3. Architecture
+**3. Architecture****
 Transaction CSV + Account CSV | v Deduplication | v Account Validation | v Curated Transactions | v Anomaly Detection | v Daily Balance Calculation
-
 Replay provides a separate demonstration of restart-safe batch processing.
 
-4. Project Files
+
+**4. Project Files**
 deduplication.py
 validation.py
 anomaly_detection.py
@@ -35,7 +34,7 @@ curated.py
 replay.py
 
 
-5. Output Files
+**5. Output Files**
 deduplicated_transactions.csv
 validated_transactions.csv
 invalid_accounts.csv
@@ -45,7 +44,7 @@ daily_balances.csv
 replayed_transactions.csv
 
 
-6. Execution Commands
+**6. Execution Commands**
 Run the following commands in order:
 
 py -3.11 deduplication.py
@@ -56,7 +55,7 @@ py -3.11 balance_calculation.py
 py -3.11 replay.py
 
 
-7. Failure Recovery Demonstration
+**7. Failure Recovery Demonstration**
 Simulate a failure:
 
 py -3.11 replay.py --fail
@@ -69,7 +68,8 @@ The replay script writes to a temporary file and replaces the final output after
 
 This demonstrates basic restart-safe file output.
 
-8. Performance Notes
+
+**8. Performance Notes**
 Technology: Python 3.11 and Pandas
 
 Processing Type: Batch Processing
@@ -101,7 +101,9 @@ Apache Spark for high-volume transactions.
 Kafka for real-time transaction streaming.
 Automated scheduling and monitoring.
 
-9. Conclusion
+
+
+**9. Conclusion**
 The project demonstrates a basic batch-processing solution for banking transaction monitoring.
 
 It identifies duplicates, validates accounts, flags suspicious transactions, calculates daily balances, and demonstrates safe batch replay.
